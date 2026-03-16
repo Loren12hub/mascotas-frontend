@@ -1,0 +1,247 @@
+/* src/pages/DireccionesPage.css */
+
+.direcciones-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tarjeta de formulario */
+.form-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.form-header {
+  background: linear-gradient(135deg, #fda4af 0%, #f9a8d4 100%); /* Rosa pastel */
+  color: white;
+  padding: 1rem 1.5rem;
+}
+
+.form-header h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.form-body {
+  padding: 1.5rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e1e1e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #fda4af; /* Rosa pastel */
+  box-shadow: 0 0 0 3px rgba(253, 164, 175, 0.1);
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #7dd3fc 0%, #a5f3fc 100%); /* Azul pastel */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+}
+
+.btn-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Tarjeta de tabla */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.table-header {
+  background: linear-gradient(135deg, #86efac 0%, #bbf7d0 100%); /* Verde pastel */
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.table-header h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.total-badge {
+  background: rgba(255,255,255,0.2);
+  padding: 0.25rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  padding: 1.5rem;
+}
+
+.direcciones-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.direcciones-table th {
+  background: #f8f9fa;
+  color: #555;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 2px solid #e1e1e1;
+}
+
+.direcciones-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e1e1e1;
+  vertical-align: middle;
+}
+
+.direcciones-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.id-badge {
+  background: #c4b5fd; /* Morado pastel */
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.cliente-badge {
+  background: #e1e1e1;
+  color: #555;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cliente-badge:hover {
+  background: #c4b5fd; /* Morado pastel */
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem !important;
+  color: #999;
+  font-style: italic;
+}
+
+/* Botones de acción */
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin: 0 0.25rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.btn-icon:hover {
+  background: #f0f0f0;
+}
+
+.btn-icon.edit:hover {
+  color: #fde047; /* Amarillo pastel */
+}
+
+.btn-icon.delete:hover {
+  color: #fda4af; /* Rosa pastel */
+}
+
+.btn-icon.view:hover {
+  color: #7dd3fc; /* Azul pastel */
+}
+
+/* Buscador */
+.search-box {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #e1e1e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-box button {
+  padding: 0.75rem 1.5rem;
+  background: #c4b5fd; /* Morado pastel */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.search-box button:hover {
+  background: #a78bfa; /* Morado pastel más oscuro */
+}
+
+.search-box button.secondary {
+  background: #95a5a6;
+}
+
+.search-box button.secondary:hover {
+  background: #7f8c8d;
+}
